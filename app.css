@@ -16,10 +16,10 @@ h1{
     background-color: #fff;
     padding: 3rem;
     border-radius: 2rem;
-    width: 45vh;
+    width: 40vh;
 }
 .amount{
-    margin: 1rem 0;
+    margin: 1.5rem 0;
 }
 form input,select,button{
     width: 100%;
@@ -58,7 +58,7 @@ i{
     margin-top: 1rem;
 }
 #msg{
-    margin: 1rem 0;
+    margin: 1.6rem 0;
     font-size: 1.2rem;
 }
 button{
